@@ -6,8 +6,6 @@
 
     $conexao = mysqli_connect($bdServidor, $bdUsuario, $bdSenha, $bdBanco);
 
-    
-
     function buscar_tarefas($conexao) {
         $sqlBusca = 'SELECT * FROM tarefas';
         $resultado = mysqli_query($conexao, $sqlBusca);
